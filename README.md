@@ -1,7 +1,8 @@
-# Reinforcement Learning desde cero — código
+# Reinforcement Learning: cuando el algoritmo no es el problema — código
 
-Código complementario del libro *Reinforcement Learning desde cero*, de Alexis Alulema: el entorno
-`rlcar`, los algoritmos (PPO, BC, DAgger, GAIL y sus combinaciones), un script por experimento, los
+Código complementario del libro *Reinforcement Learning: cuando el algoritmo no es el problema. Lo que
+un piloto que nunca aprendió a manejar puede enseñarte*, de Alexis Alulema: el entorno `rlcar`, los
+algoritmos (PPO, BC, DAgger, GAIL y sus combinaciones), un script por experimento, los
 resultados que cita el libro y los tests.
 
 Todo corre en una laptop, solo con CPU. No hace falta Unity, GPU ni una cuenta en la nube. El apéndice E
